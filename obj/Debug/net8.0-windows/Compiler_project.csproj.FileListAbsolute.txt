@@ -1,0 +1,16 @@
+D:\My Projects\Compiler project\Compiler_project\bin\Debug\net8.0-windows\Compiler_project.exe
+D:\My Projects\Compiler project\Compiler_project\bin\Debug\net8.0-windows\Compiler_project.deps.json
+D:\My Projects\Compiler project\Compiler_project\bin\Debug\net8.0-windows\Compiler_project.runtimeconfig.json
+D:\My Projects\Compiler project\Compiler_project\bin\Debug\net8.0-windows\Compiler_project.dll
+D:\My Projects\Compiler project\Compiler_project\bin\Debug\net8.0-windows\Compiler_project.pdb
+D:\My Projects\Compiler project\Compiler_project\obj\Debug\net8.0-windows\Compiler_project.Form1.resources
+D:\My Projects\Compiler project\Compiler_project\obj\Debug\net8.0-windows\Compiler_project.csproj.GenerateResource.cache
+D:\My Projects\Compiler project\Compiler_project\obj\Debug\net8.0-windows\Compiler_project.GeneratedMSBuildEditorConfig.editorconfig
+D:\My Projects\Compiler project\Compiler_project\obj\Debug\net8.0-windows\Compiler_project.AssemblyInfoInputs.cache
+D:\My Projects\Compiler project\Compiler_project\obj\Debug\net8.0-windows\Compiler_project.AssemblyInfo.cs
+D:\My Projects\Compiler project\Compiler_project\obj\Debug\net8.0-windows\Compiler_project.csproj.CoreCompileInputs.cache
+D:\My Projects\Compiler project\Compiler_project\obj\Debug\net8.0-windows\Compiler_project.dll
+D:\My Projects\Compiler project\Compiler_project\obj\Debug\net8.0-windows\refint\Compiler_project.dll
+D:\My Projects\Compiler project\Compiler_project\obj\Debug\net8.0-windows\Compiler_project.pdb
+D:\My Projects\Compiler project\Compiler_project\obj\Debug\net8.0-windows\Compiler_project.genruntimeconfig.cache
+D:\My Projects\Compiler project\Compiler_project\obj\Debug\net8.0-windows\ref\Compiler_project.dll
